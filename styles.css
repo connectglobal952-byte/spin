@@ -371,12 +371,25 @@ button {
 }
 
 .check.claim-button {
-  width: 54px;
-  border-radius: 12px;
+  width: 104px;
+  height: 52px;
+  border: 3px solid #fff;
+  border-radius: 0;
   background: var(--red);
+  color: #fff;
+  line-height: 46px;
   font-family: "Baloo 2", sans-serif;
-  font-size: 13px;
-  box-shadow: 0 5px 12px rgba(229, 0, 0, 0.18);
+  font-size: 14px;
+  text-transform: uppercase;
+  clip-path: polygon(
+    0 0,
+    calc(100% - 14px) 0,
+    100% 14px,
+    100% 100%,
+    14px 100%,
+    0 calc(100% - 14px)
+  );
+  filter: drop-shadow(0 4px 4px rgba(229, 0, 0, 0.28));
 }
 
 .confetti,
@@ -603,6 +616,16 @@ button {
 
   .prize-area {
     padding: 16px 12px 12px;
+  }
+
+  .result {
+    grid-template-columns: 52px 1fr 112px;
+  }
+
+  .check.claim-button {
+    width: 112px;
+    height: 54px;
+    font-size: 14px;
   }
 
   .prize-area h1 {
