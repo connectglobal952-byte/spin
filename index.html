@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Promotion Airtel</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Fredoka:wght@600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game">
+      <header class="topbar">
+        <button class="icon-button back" aria-label="Retour">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M30 10 16 24l14 14" /></svg>
+        </button>
+        <div class="title"><span class="gift">🎁</span><span>Promotion Airtel</span></div>
+        <button class="icon-button info" aria-label="Informations sur le jeu">i</button>
+      </header>
+
+      <section class="prize-area">
+        <h1>Tournez la roue Airtel et gagnez des lots incroyables !</h1>
+
+        <div class="wheel-wrap">
+          <div class="pointer"><span></span></div>
+          <div class="wheel-shell">
+            <div class="bulbs" aria-hidden="true"></div>
+            <div class="wheel" id="wheel">
+              <div class="sector-label sector-cash5">
+                <div class="cash-stack">💵</div>
+                <strong>500 $</strong>
+              </div>
+              <div class="sector-label sector-car">
+                <img class="prize-photo" src="car.jpg" alt="Lot voiture" />
+                <strong>Voiture</strong>
+              </div>
+              <div class="sector-label sector-bike">
+                <img class="prize-photo" src="bike.jpg" alt="Lot moto" />
+                <strong>Moto</strong>
+              </div>
+              <div class="sector-label sector-cycle">
+                <div class="prize-art">🚲</div>
+                <strong>Vélo</strong>
+              </div>
+              <div class="sector-label sector-cash1">
+                <div class="cash-stack">💵</div>
+                <strong>1 000 $</strong>
+              </div>
+              <div class="sector-label sector-cash10">
+                <div class="cash-stack">💵</div>
+                <strong>2 000 $</strong>
+              </div>
+            </div>
+            <button class="spin-now" id="spinNow" aria-label="Faire tourner la roue">
+              <span>TOURNER</span><span>MAINTENANT</span>
+            </button>
+          </div>
+        </div>
+
+        <button class="spin-button" id="spinButton">Tourner</button>
+      </section>
+
+      <section class="result result-hidden" id="result" aria-live="polite">
+        <div class="trophy">🏆</div>
+        <div class="result-copy">
+          <strong>Félicitations !</strong>
+          <span>Vous avez gagné <b id="winningPrize">500 $ !</b></span>
+        </div>
+        <button class="check" aria-label="Fermer">✓</button>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
